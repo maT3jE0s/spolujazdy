@@ -1,0 +1,12 @@
+2026-05-17 19:24:53.762098+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create table vehicles (seat integer, [*]year integer, owner_id bigint, color varchar(255), ecv varchar(255) not null, model varchar(255), primary key (ecv))"; expected "identifier"; SQL statement:
+create table vehicles (seat integer, year integer, owner_id bigint, color varchar(255), ecv varchar(255) not null, model varchar(255), primary key (ecv)) [42001-224]
+2026-05-17 19:25:59.933581+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create table vehicles (seat integer, [*]year integer, owner_id bigint, color varchar(255), ecv varchar(255) not null, model varchar(255), primary key (ecv))"; expected "identifier"; SQL statement:
+create table vehicles (seat integer, year integer, owner_id bigint, color varchar(255), ecv varchar(255) not null, model varchar(255), primary key (ecv)) [42001-224]
+2026-05-17 19:26:37.308818+02:00 jdbc[4]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "select v1_0.ecv,v1_0.color,v1_0.model,v1_0.owner_id,v1_0.seat,v1_0.[*]year from vehicles v1_0 where v1_0.owner_id=?"; expected "identifier"; SQL statement:
+select v1_0.ecv,v1_0.color,v1_0.model,v1_0.owner_id,v1_0.seat,v1_0.year from vehicles v1_0 where v1_0.owner_id=? [42001-224]
+2026-05-17 19:26:51.490357+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "select v1_0.ecv,v1_0.color,v1_0.model,v1_0.owner_id,v1_0.seat,v1_0.[*]year from vehicles v1_0 where v1_0.ecv=?"; expected "identifier"; SQL statement:
+select v1_0.ecv,v1_0.color,v1_0.model,v1_0.owner_id,v1_0.seat,v1_0.year from vehicles v1_0 where v1_0.ecv=? [42001-224]

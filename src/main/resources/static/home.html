@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <title>Spolujazdy</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<header class="top-bar">
+    <div class="logo" onclick="goToHomepage()">Spolujazdy</div>
+
+    <div class="profile-area">
+        <img id="header-profile-photo" class="profile-icon" onclick="toggleProfileMenu(event)">
+        <div id="profile-menu" class="profile-menu">
+            <div onclick="goToProfile()">Profile</div>
+            <div onclick="logout()">Log out</div>
+        </div>
+    </div>
+</header>
+
+<main>
+
+    <div class="search-box">
+        <input type="text" id="from" placeholder="From">
+        <input type="text" id="to" placeholder="To">
+        <input type="date" id="day" placeholder="Date">
+
+        <button onclick="searchRides()">Search</button>
+    </div>
+
+    <div id="rides-container"></div>
+
+</main>
+
+<script src="/js/config.js"></script>
+<script src="/js/user.js"></script>
+<script src="/js/script.js"></script>
+
+</body>
+</html>

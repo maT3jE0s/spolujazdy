@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <title>Spolujazdy</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<header class="top-bar">
+    <div class="logo" onclick="goToHomepage()">Spolujazdy</div>
+
+    <div class="profile-area">
+        <img id="header-profile-photo" class="profile-icon" onclick="toggleProfileMenu(event)">
+        <div id="profile-menu" class="profile-menu">
+            <div onclick="goToProfile()">Profile</div>
+            <div onclick="logout()">Log out</div>
+        </div>
+    </div>
+</header>
+
+<main>
+
+    <h2>My Rides</h2>
+    <button class="create-ride-btn" onclick="openCreateRide()">Create Ride</button>
+
+    <div id="my-rides-container"></div>
+
+</main>
+
+
+<div id="create-ride-modal" class="edit-modal">
+    <div class="edit-modal-content">
+        <span class="close" onclick="closeCreateRide()">&times;</span>
+        <h3>Create Ride</h3>
+        
+        <div><input id="ride-from" type="text" placeholder="From"></div>
+        <div><input id="ride-to" type="text" placeholder="To"></div>
+        <div><input id="ride-date" type="date"></div>
+        <div><input id="ride-time" type="time"></div>
+        <div><select id="ride-vehicle"></select></div>
+        <div><input id="ride-price" type="number" placeholder="Price (€)"></div>
+        <div><input id="ride-seats" type="number" placeholder="Seats"></div>
+
+        <button class="save-btn" onclick="saveRide()">Save</button>
+    </div>
+</div>
+
+<div id="edit-ride-modal" class="edit-modal">
+
+    <div class="edit-modal-content">
+
+        <span class="close" onclick="closeEditRide()">
+            &times;
+        </span>
+
+        <h3>Edit Ride</h3>
+
+        <div><input id="edit-from" type="text" placeholder="From"></div>
+        <div><input id="edit-to" type="text" placeholder="To"></div>
+        <div><input id="edit-date" type="date"></div>
+        <div><input id="edit-time" type="time"></div>
+        <div><input id="edit-price" type="number" placeholder="Price"></div>
+        <div><input id="edit-seats" type="number" placeholder="Seats"></div>
+
+        <button class="save-btn" onclick="updateRide()">
+            Save Changes
+        </button>
+
+        <button class="delete-btn" onclick="deleteRide()">
+            Delete Ride
+        </button>
+
+    </div>
+
+</div>
+
+<script src="/js/config.js"></script>
+<script src="/js/user.js"></script>
+<script src="/js/my-rides.js"></script>
+
+</body>
+</html>

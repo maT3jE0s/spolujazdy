@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin – Statistics</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<header class="admin-topbar">
+    <div class="admin-logo">Spolujazdy Admin</div>
+    <button class="admin-logout-btn" onclick="logout()">Log out</button>
+</header>
+
+<div class="admin-layout">
+
+    <aside class="admin-sidebar">
+        <div class="sidebar-item" onclick="goDashboard()">🏠 Dashboard</div>
+        <div class="sidebar-item" onclick="goToUsersManagement()">👤 Users</div>
+        <div class="sidebar-item" onclick="goToRidesManagement()">🚗 Rides</div>
+        <!-- <div class="sidebar-item" onclick="goToReservationsManagement()">📋 Reservations</div> -->
+        <div class="sidebar-item active" onclick="goToStatistics()">📊 Statistics</div>
+    </aside>
+
+    <main class="admin-content">
+        <h1>Platform Statistics</h1>
+
+        <div class="dashboard-grid">
+
+            <div class="dashboard-card big-stat">
+                <h3>Total Users</h3>
+                <p id="stat-users" class="stat-number">Loading...</p>
+            </div>
+
+            <div class="dashboard-card big-stat">
+                <h3>Total Rides</h3>
+                <p id="stat-rides" class="stat-number">Loading...</p>
+            </div>
+
+            <div class="dashboard-card big-stat">
+                <h3>Total Reservations</h3>
+                <p id="stat-reservations" class="stat-number">Loading...</p>
+            </div>
+
+            <div class="dashboard-card big-stat">
+                <h3>Total Revenue</h3>
+                <p id="stat-revenue" class="stat-number">Loading...</p>
+            </div>
+
+        </div>
+
+        <div class="charts-grid">
+
+            <div class="chart-card">
+                <h3>Daily Rides</h3>
+                <canvas id="chartRides"></canvas>
+            </div>
+
+            <div class="chart-card">
+                <h3>Daily Reservations</h3>
+                <canvas id="chartReservations"></canvas>
+            </div>
+
+            <div class="chart-card">
+                <h3>Top Drivers</h3>
+                <canvas id="chartDrivers"></canvas>
+            </div>
+
+            <div class="chart-card">
+                <h3>Popular Routes</h3>
+                <canvas id="chartRoutes"></canvas>
+            </div>
+
+            <div class="chart-card">
+                <h3>Users Breakdown</h3>
+                <canvas id="chartUserTypes"></canvas>
+            </div>
+
+            <div class="chart-card">
+                <h3>Reservation Status</h3>
+                <canvas id="chartReservationStatus"></canvas>
+            </div>
+
+            <div class="chart-card">
+                <h3>Revenue by Driver</h3>
+                <canvas id="chartRevenueDrivers"></canvas>
+            </div>
+
+            <div class="chart-card">
+                <h3>Daily Revenue</h3>
+                <canvas id="chartRevenueDaily"></canvas>
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="/js/config.js"></script>
+<script src="/js/admin.js"></script>
+<script src="/js/admin-statistics.js"></script>
+
+</body>
+</html>

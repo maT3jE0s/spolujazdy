@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <title>Spolujazdy</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<header class="top-bar">
+    <div class="logo" onclick="goToHomepage()">Spolujazdy</div>
+
+    <div class="profile-area">
+        <img id="header-profile-photo" class="profile-icon" onclick="toggleProfileMenu(event)">
+        <div id="profile-menu" class="profile-menu">
+            <div onclick="goToProfile()">Profile</div>
+            <div onclick="logout()">Log out</div>
+        </div>
+    </div>
+</header>
+
+<main class="profile-main">
+
+    <div class="profile-top">
+        <img id="profile-photo" class="profile-photo" onclick="changePhoto()">
+
+        <div class="profile-info-top">
+            <div class="profile-role" id="profile-role"></div>
+        </div>
+    </div>
+
+    <div class="profile-fields">
+
+        <div class="profile-field" onclick="editField('name')">
+            <label>Meno</label>
+            <span id="profile-name"></span>
+        </div>
+
+        <div class="profile-field" onclick="editField('email')">
+            <label>Email</label>
+            <span id="profile-email"></span>
+        </div>
+
+        <div class="profile-field" onclick="editField('phone')">
+            <label>Telefón</label>
+            <span id="profile-phone"></span>
+        </div>
+
+        <div id="vehicles-section" class="vehicles-section"></div>
+        
+        <div id="verify-section"></div>
+
+    </div>
+
+</main>
+
+
+<div id="edit-modal" class="edit-modal">
+    <div class="edit-modal-content">
+        <span class="close" onclick="closeEdit()">&times;</span>
+        <h3 id="edit-title"></h3>
+        <div><input id="edit-input" type="text"></div>
+        <button class="save-btn" onclick="saveEdit()">Save</button>
+    </div>
+</div>
+
+<div id="photo-modal" class="edit-modal">
+    <div class="edit-modal-content">
+        <span class="close" onclick="closePhotoEdit()">&times;</span>
+        <h3>Change profile photo</h3>
+        <div><input type="file" id="photo-input" accept="image/*"></div>
+        <button class="save-btn" onclick="savePhoto()">Save</button>
+    </div>
+</div>
+
+<div id="vehicle-modal" class="edit-modal">
+    <div class="edit-modal-content">
+        <span class="close" onclick="closeVehicleModal()">&times;</span>
+        <h3>Add vehicle</h3>
+        <div><input type="text" id="vehicle-ecv" placeholder="ECV"></div>
+        <div><input type="text" id="vehicle-model" placeholder="Model"></div>
+        <div><input type="number" id="vehicle-year" placeholder="Year"></div>
+        <div><input type="number" id="vehicle-seat" placeholder="Seats"></div>
+        <div><input type="text" id="vehicle-color" placeholder="Color"></div>
+        <button class="save-btn" onclick="saveVehicle()">
+            Save vehicle
+        </button>
+    </div>
+</div>
+
+<script src="/js/config.js"></script>
+<script src="/js/user.js"></script>
+<script src="/js/profile.js"></script>
+
+</body>
+</html>

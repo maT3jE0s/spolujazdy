@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Spolujazdy</title>
+    <link rel="stylesheet" href="/css/style.css">
+
+</head>
+<body>
+
+<header class="top-bar">
+    <div class="logo">Spolujazdy</div>
+
+    <div class="auth-buttons">
+        <button class="login-btn" onclick="openLogin()">Login</button>
+        <button class="signup-btn" onclick="openSignup()">Sign up</button>
+    </div>
+
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+</header>
+
+<div id="mobile-menu" class="mobile-menu">
+    <button onclick="openLogin()">Login</button>
+    <button onclick="openSignup()">Sign up</button>
+</div>
+
+<div id="login-modal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeLogin()">&times;</span>
+
+        <h2>Login</h2>
+
+        <input type="text" id="login-username" placeholder="Email">
+        <input type="password" id="login-password" placeholder="Password">
+
+        <button onclick="login()" class="submit-login">Confirm</button>
+    </div>
+</div>
+
+<div id="signup-modal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeSignup()">&times;</span>
+
+        <h2>Registration</h2>
+
+        <input type="email" id="signup-email" placeholder="Email">
+        <input type="name" id="signup-name" placeholder="Name">
+        <input type="password" id="signup-password" placeholder="Password">
+        <input type="password" id="signup-confirm" placeholder="Confirm password">
+
+        <button onclick="signup()" class="submit-login">Confirm</button>
+    </div>
+</div>
+
+<main>
+
+    <div class="search-box">
+        <input type="text" id="from" placeholder="From">
+        <input type="text" id="to" placeholder="To">
+        <input type="date" id="day" placeholder="Date">
+
+        <button onclick="searchRides()">Search</button>
+    </div>
+
+    <div id="rides-container"></div>
+
+</main>
+
+<script src="/js/config.js"></script>
+<script src="/js/script.js"></script>
+
+</body>
+</html>

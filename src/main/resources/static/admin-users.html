@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<header class="admin-topbar">
+
+    <div class="admin-logo">
+        Spolujazdy Admin
+    </div>
+
+    <button class="admin-logout-btn" onclick="logout()">
+        Log out
+    </button>
+
+</header>
+
+<div class="admin-layout">
+
+    <aside class="admin-sidebar">
+        <div class="sidebar-item" onclick="goDashboard()">🏠 Dashboard</div>
+        <div class="sidebar-item active" onclick="goToUsersManagement()">👤 Users</div>
+        <div class="sidebar-item" onclick="goToRidesManagement()">🚗 Rides</div>
+        <!-- <div class="sidebar-item" onclick="goToReservationsManagement()">📋 Reservations</div> -->
+        <div class="sidebar-item" onclick="goToStatistics()">📊 Statistics</div>
+    </aside>
+
+    <main class="admin-content">
+        <h1>Users Management</h1>
+
+        <div class="filters-card">
+            <h3>Filters</h3>
+
+            <div class="filters-row">
+                <input type="text" id="filter-name" placeholder="Search by name">
+
+                <select id="filter-role">
+                    <option value="">All roles</option>
+                    <option value="USER">User</option>
+                    <option value="DRIVER">Driver</option>
+                    <option value="BANNED">Banned</option>
+                </select>
+
+                <button class="filter-btn" onclick="applyFilters()">Apply</button>
+            </div>
+        </div>
+
+        <div id="users-list" class="users-list"></div>
+    </main>
+</div>
+
+<script src="/js/config.js"></script>
+<script src="/js/admin.js"></script>
+<script src="/js/admin-users.js"></script>
+
+</body>
+</html>
